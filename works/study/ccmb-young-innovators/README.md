@@ -12,6 +12,8 @@ A preparation pack for a curious Class 10 student. **This is independent practic
 
 **Strategy:** first learn the idea, then solve without looking, then explain why the right answer works and why a tempting wrong answer does not. Do not worry if maths is a weak point: our arithmetic is accessible, with worked examples.
 
+6. [New: molecular lab reasoning](06-lab-reasoning/README.md) — PCR, sequencing, controls, data case files and a separate 20-question practice set.
+
 ## What we know—and don't know
 
 - [CCMB's outreach page](https://www.ccmb.res.in/Outreach/Programs) describes interactions with scientists, scientific methodology, experiments and instrumentation in its Young Innovators programme. It is a general programme description, not the current year's exact syllabus.
