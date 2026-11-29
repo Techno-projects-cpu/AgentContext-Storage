@@ -1,5 +1,7 @@
 # Chekumuki: start here ⚔️
 
+> ✅ **DONE — district preliminary:** the student reported 32/40 and that the team did not advance. The six selected schools’ marks and exact ranking/margin remain unverified. Material, original photos and bus packs remain available for reference. [All study statuses](../README.md).
+
 - **[Fresh material →](fresh/README.md)** — new regular study material and the bus packs kept available for continued study.
 - **[Everyday Science →](fresh/13-everyday-science/README.md)** — JVV-style familiar phenomena, paper questions and the chemistry behind them.
 - **[New Knowledge Expedition →](fresh/12-knowledge-expedition/README.md)** — regular science, Telugu, maths, picture connections and practice.
