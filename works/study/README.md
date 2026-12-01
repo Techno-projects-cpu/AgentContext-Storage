@@ -9,8 +9,11 @@ A quick view of what has finished and what still needs attention. **Done means t
 
 ## 🔄 Still to prepare / active
 
-- **CCMB Young Innovators — preparation ongoing.** [Start here](ccmb-young-innovators/README.md) · [molecular-lab reasoning and practice](ccmb-young-innovators/06-lab-reasoning/README.md). The current official notice and selection rules need confirmation; preparation files existing does not mean the programme or test is complete.
-- **Vignan Vidyanikethan AI science fair — preparation ongoing.** [Phone-first demo and judge preparation](vignan-ai-science-fair/README.md). The project exists, but the live demonstration, device behaviour and fair outcome must not be treated as verified or completed until the student confirms them.
+- **Vignan Vidyanikethan AI science fair — current priority.** [Phone-first demo and judge preparation](vignan-ai-science-fair/README.md). The project exists, but the live demonstration, device behaviour and fair outcome must not be treated as verified or completed until the student confirms them.
+
+## ⏭️ Missed / not proceeding
+
+- **CCMB Young Innovators — registration deadline missed**, as reported by the student. This opportunity is no longer the current focus; the [study material](ccmb-young-innovators/README.md) remains available for reference. This is not a claim of participation or a selection result.
 
 ## ⏸️ Status not confirmed
 
