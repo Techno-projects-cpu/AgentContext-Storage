@@ -1,6 +1,6 @@
 # CCMB Young Innovators: From Zero to Scientist Mode 🔬⚔️
 
-> 🔄 **ONGOING — preparation:** the CCMB programme/test is not marked done. Confirm the current official notice and rules. [All study statuses](../README.md).
+> ⏭️ **REGISTRATION MISSED:** the student reports missing the registration deadline for this opportunity. Preparation is no longer the current focus; these notes remain for reference. [Current priority: science fair](../vignan-ai-science-fair/README.md) · [All study statuses](../README.md).
 
 A preparation pack for a curious Class 10 student. **This is independent practice, not an official CCMB syllabus, sample paper, test pattern, selection criterion or promise of selection.** We do not know the current test's question type, length, marking, or exact topic weight. Focus on understanding and ask your teacher to confirm the current notice.
 

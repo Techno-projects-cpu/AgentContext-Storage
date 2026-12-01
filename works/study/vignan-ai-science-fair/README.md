@@ -1,6 +1,6 @@
 # Vignan Vidyanikethan AI: science-fair preparation 📱
 
-> 🔄 **ONGOING — fair preparation:** the website project exists, but the live demo and fair outcome are not yet confirmed. [All study statuses](../README.md).
+> 🎯 **CURRENT PRIORITY — science-fair preparation:** the website project exists, but the live demo and fair outcome are not yet confirmed. [All study statuses](../README.md).
 
 - [Phone-first fair preparation](03-fair-preparation/README.md) — demonstration, evidence plan and judge questions without assuming a laptop.
 - [Website presentation notes](01-website-presentation-notes.md) — problem, proposed solution and honest demonstration.
